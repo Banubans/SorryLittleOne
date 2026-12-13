@@ -10,9 +10,9 @@ config_version=5
 
 [application]
 
-config/name="Hrrgame Dev (6)"
-run/main_scene="uid://b5y5llrml16n5"
-config/features=PackedStringArray("4.8", "GL Compatibility")
+config/name="Sorry, Little One"
+run/main_scene="uid://c381sujkdpmgn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [autoload]
