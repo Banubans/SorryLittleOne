@@ -33,6 +33,7 @@
 [ext_resource type="Texture2D" uid="uid://cil6au8an52us" path="res://scene/room3/room3 sprites/locations/walls.png" id="20_hcybl"]
 [ext_resource type="AudioStream" uid="uid://beepcm2mrflpd" path="res://scene/room3/room3 sounds/ambience.wav" id="23_dovcx"]
 [ext_resource type="AudioStream" uid="uid://cmy3by2kdhfeu" path="res://scene/room3/room3 sounds/neudacha.mp3" id="27_nsge6"]
+[ext_resource type="Script" uid="uid://y38ftx2b6ruu" path="res://scripts/finish.gd" id="34_ciocp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vnna8"]
 size = Vector2(1431, 49)
@@ -107,6 +108,11 @@ size = Vector2(469.03845, 117.85217)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0re6k"]
 size = Vector2(500.034, 115.73749)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ciocp"]
+size = Vector2(180, 149)
+
+[sub_resource type="GDScript" id="GDScript_kghtk"]
+
 [node name="room3" type="Node2D" unique_id=1184106167]
 position = Vector2(616, 454)
 script = ExtResource("1_54kmt")
@@ -122,7 +128,7 @@ fake_key_sfx = ExtResource("5_8djkx")
 stream = ExtResource("4_n7i60")
 
 [node name="player-for-room3" parent="." unique_id=1170998838 instance=ExtResource("3_54kmt")]
-position = Vector2(35, 1231)
+position = Vector2(18, 1206)
 
 [node name="GameOverUI" type="CanvasLayer" parent="." unique_id=587084221 groups=["game_over"]]
 visible = false
@@ -801,4 +807,13 @@ stream = ExtResource("6_73myd")
 [node name="FailAudio" type="AudioStreamPlayer" parent="." unique_id=1656913636]
 stream = ExtResource("27_nsge6")
 
+[node name="finish" type="Area2D" parent="." unique_id=1216940323]
+script = ExtResource("34_ciocp")
+
+[node name="ExitTrigger" type="CollisionShape2D" parent="finish" unique_id=1248245990]
+position = Vector2(-231, -396)
+shape = SubResource("RectangleShape2D_ciocp")
+script = SubResource("GDScript_kghtk")
+
 [connection signal="body_entered" from="SpawnTrigger" to="SpawnTrigger" method="_on_body_entered"]
+[connection signal="body_entered" from="finish" to="finish" method="_on_body_entered"]
