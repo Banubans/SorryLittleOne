@@ -144,6 +144,7 @@ scale = Vector2(2.6120253, 3.4618547)
 texture = ExtResource("5_v7yk4")
 
 [node name="Object (NN)" type="Sprite2D" parent="." unique_id=1669976813]
+z_index = 7
 position = Vector2(300, 139)
 scale = Vector2(2.0398006, 1.5909091)
 texture = ExtResource("6_wa7oi")
