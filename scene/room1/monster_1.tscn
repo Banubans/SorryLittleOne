@@ -62,7 +62,6 @@ shape = SubResource("RectangleShape2D_lh0s4")
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1074328457]
 path_desired_distance = 10.0
 target_desired_distance = 20.0
-debug_enabled = true
 
 [node name="PuddleTimer" type="Timer" parent="." unique_id=2058492601]
 wait_time = 3.0
