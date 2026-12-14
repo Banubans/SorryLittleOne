@@ -8,7 +8,7 @@ enum{
 }
 
 @onready var anim = $AnimatedSprite2D
-var speed = 300
+var speed = 300 * 3
 var idle_dir = DOWN
 @onready var flashlight: PointLight2D = $PointLight2D
 var light_state: String = "normal"

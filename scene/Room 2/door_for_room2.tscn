@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dsiit50md807u"]
 
 [ext_resource type="Script" uid="uid://btk8tcnpdpxi1" path="res://scripts/door_2.gd" id="1_egd5q"]
-[ext_resource type="Texture2D" uid="uid://dr3nvcrfxs7by" path="res://seedream-5_0-flash_Pixel_art_game_asset_an_old_dil-no-bg-preview (carve.photos).png" id="2_egd5q"]
+[ext_resource type="Texture2D" uid="uid://dr3nvcrfxs7by" path="res://assets/seedream-5_0-flash_Pixel_art_game_asset_an_old_dil-no-bg-preview (carve.photos).png" id="2_egd5q"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_52ak3"]
 size = Vector2(179, 207)

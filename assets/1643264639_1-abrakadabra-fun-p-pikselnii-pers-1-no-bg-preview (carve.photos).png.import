@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blmih0ityasla"
-path="res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex"
+uid="uid://d2xv8biysvohd"
+path="res://.godot/imported/1643264639_1-abrakadabra-fun-p-pikselnii-pers-1-no-bg-preview (carve.photos).png-860db1b473d7535409d045586f72ef05.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://icon.svg"
-dest_files=["res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex"]
+source_file="res://assets/1643264639_1-abrakadabra-fun-p-pikselnii-pers-1-no-bg-preview (carve.photos).png"
+dest_files=["res://.godot/imported/1643264639_1-abrakadabra-fun-p-pikselnii-pers-1-no-bg-preview (carve.photos).png-860db1b473d7535409d045586f72ef05.ctex"]
 
 [params]
 
@@ -41,6 +41,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

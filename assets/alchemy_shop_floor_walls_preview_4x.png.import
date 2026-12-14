@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bm3wjuycao8wr"
-path="res://.godot/imported/crack.png-a3dce2c122b61fa28d0c3155e47d456a.ctex"
+uid="uid://i0cfn3pixxr2"
+path="res://.godot/imported/alchemy_shop_floor_walls_preview_4x.png-975fd9fd9dd092df9246218c420a620c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://crack.png"
-dest_files=["res://.godot/imported/crack.png-a3dce2c122b61fa28d0c3155e47d456a.ctex"]
+source_file="res://assets/alchemy_shop_floor_walls_preview_4x.png"
+dest_files=["res://.godot/imported/alchemy_shop_floor_walls_preview_4x.png-975fd9fd9dd092df9246218c420a620c.ctex"]
 
 [params]
 
