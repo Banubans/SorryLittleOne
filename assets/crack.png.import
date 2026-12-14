@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2xv8biysvohd"
-path="res://.godot/imported/1643264639_1-abrakadabra-fun-p-pikselnii-pers-1-no-bg-preview (carve.photos).png-2d72c8e07d986cceb2050242b1cafa59.ctex"
+uid="uid://bm3wjuycao8wr"
+path="res://.godot/imported/crack.png-c57940df98ba36872b5bf7801bd392a6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://1643264639_1-abrakadabra-fun-p-pikselnii-pers-1-no-bg-preview (carve.photos).png"
-dest_files=["res://.godot/imported/1643264639_1-abrakadabra-fun-p-pikselnii-pers-1-no-bg-preview (carve.photos).png-2d72c8e07d986cceb2050242b1cafa59.ctex"]
+source_file="res://assets/crack.png"
+dest_files=["res://.godot/imported/crack.png-c57940df98ba36872b5bf7801bd392a6.ctex"]
 
 [params]
 

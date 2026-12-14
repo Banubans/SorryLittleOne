@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8dympp7q5uyw"
-path="res://.godot/imported/book_shop_final.png-6e472b0003e205475282d48cad0d49ac.ctex"
+uid="uid://dr3nvcrfxs7by"
+path="res://.godot/imported/seedream-5_0-flash_Pixel_art_game_asset_an_old_dil-no-bg-preview (carve.photos).png-f9c442bd5958a40875bfec90f7028725.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://book_shop_final.png"
-dest_files=["res://.godot/imported/book_shop_final.png-6e472b0003e205475282d48cad0d49ac.ctex"]
+source_file="res://assets/seedream-5_0-flash_Pixel_art_game_asset_an_old_dil-no-bg-preview (carve.photos).png"
+dest_files=["res://.godot/imported/seedream-5_0-flash_Pixel_art_game_asset_an_old_dil-no-bg-preview (carve.photos).png-f9c442bd5958a40875bfec90f7028725.ctex"]
 
 [params]
 

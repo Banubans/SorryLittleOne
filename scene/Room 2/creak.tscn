@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b2pgmt6n650l7"]
 
-[ext_resource type="Script" uid="uid://di4cbxy1c7v8s" path="res://creak.gd" id="1_p6x12"]
-[ext_resource type="Texture2D" uid="uid://bm3wjuycao8wr" path="res://crack.png" id="2_md0rb"]
-[ext_resource type="AudioStream" uid="uid://rgeh24auxid8" path="res://the-fall-of-a-huge-object-and-split-into-smithereens.mp3" id="3_md0rb"]
+[ext_resource type="Script" uid="uid://di4cbxy1c7v8s" path="res://scripts/creak.gd" id="1_p6x12"]
+[ext_resource type="Texture2D" uid="uid://bm3wjuycao8wr" path="res://assets/crack.png" id="2_md0rb"]
+[ext_resource type="AudioStream" uid="uid://rgeh24auxid8" path="res://assets/the-fall-of-a-huge-object-and-split-into-smithereens.mp3" id="3_md0rb"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vkqoe"]
 radius = 34.20526
